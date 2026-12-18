@@ -1,0 +1,10 @@
+version: "3"
+services:
+  servidor2_web:
+    build:
+      dockerfile: Dockerfile
+    ports:
+      - 8085:5000
+networks:
+  default:
+    name: coneccion
